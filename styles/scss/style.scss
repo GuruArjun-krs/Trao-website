@@ -1,0 +1,11 @@
+@use '../scss/Colors/colors' as clr;
+@use '../scss/Typography/typography' as typo;
+
+body {
+    font-family: typo.$font_regular;
+    background-color: clr.$bg_clr;
+}
+
+._trao_header{
+    padding: 30px 0px
+}

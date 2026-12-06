@@ -1,0 +1,16 @@
+{
+  "name": "trao",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch styles/scss:styles/css",
+    "build": "sass styles/scss:styles/css --style=compressed --no-source-map"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
