@@ -1,11 +1,89 @@
-@use '../scss/Colors/colors' as clr;
-@use '../scss/Typography/typography' as typo;
+@use 'Colors/colors' as clr;
+@use 'Typography/typography' as typo;
+@use 'Mixins/mixins' as m;
 
 body {
     font-family: typo.$font_regular;
     background-color: clr.$bg_clr;
+    color: clr.$primary_txt_clr;
 }
 
-._trao_header{
-    padding: 30px 0px
+main {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+._trao_header {
+    padding: 30px 0px;
+
+    ._primary_pattern {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+    }
+
+    nav ._trao_header_tabs {
+        @include m.trao_flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        gap: 24px;
+        cursor: pointer;
+
+        ._trao_bookcall_cta {
+            background-color: clr.$primary_clr_500;
+            padding: 12px 24px;
+            color: clr.$white_clr;
+            border-radius: 8px;
+        }
+
+        li {
+            list-style: none;
+            font-size: 14px;
+
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+        }
+    }
+}
+
+._trao_hero_section {
+    width: 100%;
+    max-width: calc(100% - 850px);
+    padding-bottom: 16px;
+
+    h1 {
+        font-family: typo.$font_regular;
+        font-weight: 500;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+
+.trao_primary_btn {
+    @include m.trao_btn;
+    background-color: clr.$primary_clr_500;
+    color: clr.$white_clr;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: clr.$primary_clr_50;
+        border: 1px solid clr.$primary_clr_500;
+        color: clr.$primary_clr_500;
+    }
+}
+
+._hero_section_pattern {
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    z-index: -1;
+    opacity: 0.4;
 }
