@@ -14,6 +14,7 @@ body {
   font-family: "Melun-Regular", sans-serif;
   background-color: #F3F3F2;
   color: #1A1A1A;
+  overflow-x: hidden;
 }
 
 main {
@@ -21,6 +22,8 @@ main {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+  position: relative;
+  overflow-x: hidden;
 }
 
 ._trao_header {
@@ -30,7 +33,52 @@ main {
   position: absolute;
   top: 0;
   left: 0;
+  width: 100%;
+  height: auto;
   z-index: -1;
+  pointer-events: none;
+}
+._trao_header ._trao_header_inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+._trao_header ._trao_logo {
+  display: block;
+  height: auto;
+}
+._trao_header ._trao_header_actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+._trao_header ._trao_bookcall_cta {
+  background-color: #017752;
+  padding: 12px 24px;
+  color: #FFFFFF;
+  border: 1px solid #017752;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+._trao_header ._trao_bookcall_cta:hover {
+  background-color: #E6F1EE;
+  color: #017752;
+}
+._trao_header ._trao_menu_toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  background: transparent;
+  border: none;
+  color: #1A1A1A;
+  cursor: pointer;
 }
 ._trao_header nav ._trao_header_tabs {
   display: flex;
@@ -42,24 +90,65 @@ main {
   gap: 24px;
   cursor: pointer;
 }
-._trao_header nav ._trao_header_tabs ._trao_bookcall_cta {
-  background-color: #017752;
-  padding: 12px 24px;
-  color: #FFFFFF;
-  border-radius: 8px;
-}
 ._trao_header nav ._trao_header_tabs li {
   list-style: none;
   font-size: 14px;
+  white-space: nowrap;
 }
 ._trao_header nav ._trao_header_tabs li a {
   text-decoration: none;
   color: inherit;
 }
+@media (max-width: 991px) {
+  ._trao_header ._trao_header_actions {
+    gap: 12px;
+  }
+  ._trao_header ._trao_menu_toggle {
+    display: inline-flex;
+  }
+  ._trao_header ._trao_nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    right: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #B0D5C9;
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    z-index: 20;
+  }
+  ._trao_header ._trao_nav.is-open {
+    display: block;
+  }
+  ._trao_header ._trao_nav ._trao_header_tabs {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+@media (max-width: 768px) {
+  ._trao_header {
+    padding: 20px 20px;
+  }
+  ._trao_header ._primary_pattern {
+    height: 150px;
+    object-fit: cover;
+    object-position: center top;
+  }
+  ._trao_header ._trao_logo {
+    width: 84px;
+  }
+  ._trao_header ._trao_bookcall_cta {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+}
 
 ._trao_hero_section {
   width: 100%;
-  max-width: calc(100% - 850px);
+  max-width: 590px;
   padding-bottom: 16px;
 }
 ._trao_hero_section h1 {
@@ -68,6 +157,22 @@ main {
 }
 ._trao_hero_section p {
   font-size: 16px;
+}
+@media (max-width: 768px) {
+  ._trao_hero_section {
+    max-width: 100%;
+    padding: 0 24px 20px;
+  }
+  ._trao_hero_section h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+  ._trao_hero_section p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 0;
+  }
 }
 
 .trao_primary_btn {
@@ -89,8 +194,19 @@ main {
   position: absolute;
   bottom: 0px;
   left: 0;
+  width: 100%;
+  height: auto;
   z-index: -1;
   opacity: 0.4;
+  pointer-events: none;
+}
+@media (max-width: 768px) {
+  ._hero_section_pattern {
+    height: 210px;
+    object-fit: cover;
+    object-position: center bottom;
+    opacity: 0.45;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
