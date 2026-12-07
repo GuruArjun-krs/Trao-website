@@ -1,0 +1,14 @@
+@use '../Colors/colors' as clr;
+
+@mixin trao_flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin trao_btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid clr.$primary_clr_500;
+}
