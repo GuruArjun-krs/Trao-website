@@ -1,0 +1,50 @@
+@use '../Colors/colors' as clr;
+
+@mixin trao_flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin trao_btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid clr.$primary_clr_500;
+}
+
+@mixin trao_wrapper {
+    min-height: 390px;
+    width: 100%;
+    padding: 64px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin trao_wrapper_child {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    h2 {
+        font-size: 32px;
+        line-height: 1.3;
+        margin: 0;
+        color: clr.$primary_clr_50;
+        text-align: center;
+
+        span {
+            color: clr.$white_clr;
+        }
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        margin: 0;
+        color: clr.$white_clr;
+    }
+}

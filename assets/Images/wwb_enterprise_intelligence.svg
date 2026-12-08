@@ -1,0 +1,64 @@
+<svg width="1120" height="640" viewBox="0 0 1120 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1120" height="640" rx="16" fill="#090A0C"/>
+  <rect width="1120" height="54" fill="#0D0E11"/>
+  <line x1="0" y1="54" x2="1120" y2="54" stroke="#1E2025"/>
+  <text x="24" y="33" fill="#E4E6EB" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">TRAO INTEL</text>
+  <rect x="944" y="13" width="150" height="28" rx="14" fill="#17191D" stroke="#282B32"/>
+  <circle cx="964" cy="27" r="4" fill="#349275"/>
+  <text x="976" y="31" fill="#D5D8E0" font-family="system-ui, -apple-system, sans-serif" font-size="11">42 Sources Indexed</text>
+
+  <!-- Sidebar Sources -->
+  <rect x="0" y="54" width="250" height="586" fill="#0B0C0E"/>
+  <line x1="250" y1="54" x2="250" y2="640" stroke="#1E2025"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="20" y="88" fill="#E5E7EB" font-size="13" font-weight="600">Connected Knowledge</text>
+    <rect x="20" y="108" width="210" height="38" rx="8" fill="#14161A" stroke="#24272F"/>
+    <text x="34" y="131" fill="#E5E7EB" font-size="11">Snowflake Data Warehouse</text>
+    <rect x="20" y="156" width="210" height="38" rx="8" fill="#14161A" stroke="#24272F"/>
+    <text x="34" y="179" fill="#E5E7EB" font-size="11">Confluence + Notion Wiki</text>
+    <rect x="20" y="204" width="210" height="38" rx="8" fill="#14161A" stroke="#24272F"/>
+    <text x="34" y="227" fill="#E5E7EB" font-size="11">Drive Contracts &amp; SOPs</text>
+    <rect x="20" y="252" width="210" height="38" rx="8" fill="#14161A" stroke="#24272F"/>
+    <text x="34" y="275" fill="#E5E7EB" font-size="11">Jira &amp; Support Escalations</text>
+  </g>
+
+  <!-- Main Intelligence View -->
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <rect x="284" y="84" width="800" height="48" rx="12" fill="#131519" stroke="#2A2E38"/>
+    <text x="306" y="113" fill="#E5E7EB" font-size="12.5">Compare Q3 enterprise churn drivers across APAC and EMEA contracts</text>
+    <rect x="994" y="94" width="76" height="28" rx="8" fill="#017752"/>
+    <text x="1014" y="112" fill="#FFFFFF" font-size="11" font-weight="600">Analyze</text>
+
+    <!-- KPI Cards -->
+    <rect x="284" y="156" width="252" height="106" rx="12" fill="#111317" stroke="#22252D"/>
+    <text x="304" y="184" fill="#9CA3AF" font-size="11">Documents Synthesized</text>
+    <text x="304" y="224" fill="#FFFFFF" font-size="28" font-weight="700">1,284</text>
+    <text x="304" y="246" fill="#349275" font-size="10.5">100% citation-backed</text>
+
+    <rect x="558" y="156" width="252" height="106" rx="12" fill="#111317" stroke="#22252D"/>
+    <text x="578" y="184" fill="#9CA3AF" font-size="11">Avg. Query Latency</text>
+    <text x="578" y="224" fill="#FFFFFF" font-size="28" font-weight="700">1.4s</text>
+    <text x="578" y="246" fill="#8C7EFF" font-size="10.5">RBAC &amp; SOC-2 scoped</text>
+
+    <rect x="832" y="156" width="252" height="106" rx="12" fill="#111317" stroke="#22252D"/>
+    <text x="852" y="184" fill="#9CA3AF" font-size="11">Hours Saved Weekly</text>
+    <text x="852" y="224" fill="#FFFFFF" font-size="28" font-weight="700">340 hrs</text>
+    <text x="852" y="246" fill="#349275" font-size="10.5">Across 6 departments</text>
+
+    <!-- Synthesis Answer Panel -->
+    <rect x="284" y="286" width="800" height="310" rx="12" fill="#111317" stroke="#22252D"/>
+    <text x="308" y="320" fill="#F3F4F6" font-size="14" font-weight="600">Executive Synthesis · Cited Findings</text>
+    <rect x="308" y="342" width="752" height="70" rx="8" fill="#16191F"/>
+    <text x="324" y="366" fill="#E5E7EB" font-size="12" font-weight="500">1. Onboarding time-to-value exceeded 30 days in 62% of APAC accounts</text>
+    <text x="324" y="390" fill="#9CA3AF" font-size="11">Source: Q3_Renewal_Audit.pdf · Snowflake table `renewal_cohorts`</text>
+
+    <rect x="308" y="426" width="752" height="70" rx="8" fill="#16191F"/>
+    <text x="324" y="450" fill="#E5E7EB" font-size="12" font-weight="500">2. EMEA expansion correlated strongly with SSO + automated reporting</text>
+    <text x="324" y="474" fill="#9CA3AF" font-size="11">Source: Enterprise_CS_Notes.md · Jira Escalation Cluster #19</text>
+
+    <rect x="308" y="510" width="752" height="62" rx="8" fill="#0E221A" stroke="#017752"/>
+    <text x="324" y="538" fill="#E6F1EE" font-size="12" font-weight="500">Recommended Action: Deploy guided SSO setup &amp; automated 14-day health check alerts.</text>
+    <text x="324" y="558" fill="#8AC0AF" font-size="10.5">Export to Deck · Share to Leadership Channel</text>
+  </g>
+</svg>
+
