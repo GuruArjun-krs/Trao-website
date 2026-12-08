@@ -905,3 +905,460 @@ main {
         }
     }
 }
+
+._trao_why_wrapper {
+    width: 100%;
+    padding: 72px 24px 56px;
+
+    ._trao_why_container {
+        width: 100%;
+        max-width: 1140px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    ._trao_why_header {
+        width: 100%;
+        max-width: 780px;
+        margin: 0 auto;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+
+        h2 {
+            font-size: 32px;
+            line-height: 1.3;
+            margin: 0;
+            color: clr.$primary_clr_500;
+
+            span {
+                color: clr.$primary_txt_clr;
+            }
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.55;
+            margin: 0 auto;
+            max-width: 480px;
+            color: clr.$primary_txt_clr;
+        }
+    }
+
+    ._trao_why_bento {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1.42fr 1fr;
+        grid-template-rows: 175px 65px 45px 215px;
+        gap: 16px;
+    }
+
+    ._trao_why_card {
+        background-color: #B5DBCE;
+        border-radius: 16px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+        text-align: left;
+
+        ._trao_why_card_body {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+
+            h3 {
+                font-family: typo.$font_bold;
+                font-size: 16px;
+                line-height: 1.3;
+                margin: 0;
+                color: clr.$primary_txt_clr;
+            }
+
+            p {
+                font-size: 12.5px;
+                line-height: 1.45;
+                margin: 0;
+                color: #2A3531;
+            }
+        }
+    }
+
+    ._trao_why_graphic {
+        width: 100%;
+
+        img,
+        svg {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    ._trao_why_card_ai {
+        grid-column: 1;
+        grid-row: 1 / 4;
+        padding-top: 16px;
+    }
+
+    ._trao_why_spacer {
+        background-color: #EAEAEA;
+        border-radius: 14px;
+    }
+
+    ._trao_why_spacer_top {
+        grid-column: 3;
+        grid-row: 1 / 2;
+        width: 175px;
+        height: 175px;
+        justify-self: start;
+        align-self: start;
+    }
+
+    ._trao_why_card_crafted_top {
+        grid-column: 2;
+        grid-row: 1 / 3;
+        padding-bottom: 0;
+
+        ._trao_why_graphic_browser {
+            margin-top: 12px;
+        }
+    }
+
+    ._trao_why_card_crafted_bottom {
+        grid-column: 2;
+        grid-row: 3 / 5;
+        padding-top: 14px;
+
+        ._trao_why_graphic_steps {
+            margin-bottom: 12px;
+        }
+    }
+
+    ._trao_why_card_scalable {
+        grid-column: 3;
+        grid-row: 2 / 5;
+        padding-bottom: 0;
+
+        ._trao_why_graphic_scale {
+            margin-top: 14px;
+        }
+    }
+
+    ._trao_why_spacer_bottom {
+        grid-column: 1;
+        grid-row: 4 / 5;
+        width: 175px;
+        height: 175px;
+        justify-self: end;
+        align-self: start;
+    }
+
+    @media (max-width: 991px) {
+        padding: 56px 24px 44px;
+
+        ._trao_why_container {
+            gap: 36px;
+        }
+
+        ._trao_why_header h2 {
+            font-size: 28px;
+        }
+
+        ._trao_why_bento {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-rows: auto;
+        }
+
+        ._trao_why_card_ai,
+        ._trao_why_card_crafted_top,
+        ._trao_why_card_crafted_bottom,
+        ._trao_why_card_scalable {
+            grid-column: auto;
+            grid-row: auto;
+        }
+
+        ._trao_why_spacer {
+            display: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding: 48px 24px 36px;
+
+        ._trao_why_container {
+            gap: 24px;
+        }
+
+        ._trao_why_header {
+            text-align: left;
+            margin: 0;
+            gap: 10px;
+
+            h2 {
+                font-size: 24px;
+                line-height: 1.3;
+            }
+
+            p {
+                font-size: 14.5px;
+                margin: 0;
+            }
+        }
+
+        ._trao_why_bento {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-rows: auto;
+            gap: 14px;
+        }
+
+        ._trao_why_card_ai {
+            grid-column: 1 / 4;
+            grid-row: 1;
+        }
+
+        ._trao_why_spacer_top {
+            display: block;
+            grid-column: 4 / 5;
+            grid-row: 1;
+            width: 100%;
+            height: 100%;
+            min-height: 120px;
+        }
+
+        ._trao_why_card_crafted_top {
+            grid-column: 1 / -1;
+            grid-row: 2;
+        }
+
+        ._trao_why_card_crafted_bottom {
+            grid-column: 1 / -1;
+            grid-row: 3;
+        }
+
+        ._trao_why_card_scalable {
+            grid-column: 2 / -1;
+            grid-row: 4;
+        }
+
+        ._trao_why_spacer_bottom {
+            display: none;
+        }
+    }
+
+    @media (max-width: 480px) {
+        padding: 40px 20px 28px;
+
+        ._trao_why_header h2 {
+            font-size: 22px;
+        }
+
+        ._trao_why_card {
+            padding: 16px;
+            border-radius: 14px;
+
+            ._trao_why_card_body {
+                h3 {
+                    font-size: 15px;
+                }
+
+                p {
+                    font-size: 12px;
+                }
+            }
+        }
+
+        ._trao_why_card_crafted_top,
+        ._trao_why_card_scalable {
+            padding-bottom: 0;
+        }
+    }
+}
+
+._trao_security_wrapper {
+    width: 100%;
+    padding: 32px 24px 80px;
+
+    ._trao_security_card {
+        width: 100%;
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 64px 40px;
+        border-radius: 16px;
+        background-color: #E7E5E0;
+        background-image: radial-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 0),
+            radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 0);
+        background-size: 14px 14px;
+        background-position: 0 0, 7px 7px;
+        display: flex;
+        flex-direction: column;
+        gap: 44px;
+    }
+
+    ._trao_security_header {
+        width: 100%;
+        max-width: 720px;
+        margin: 0 auto;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        h2 {
+            font-family: typo.$font_bold;
+            font-size: 32px;
+            line-height: 1.25;
+            margin: 0;
+            color: clr.$primary_txt_clr;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.55;
+            margin: 0;
+            color: clr.$primary_txt_clr;
+        }
+    }
+
+    ._trao_security_grid {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    ._trao_security_item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0 12px;
+        position: relative;
+
+        &:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -10px;
+            bottom: 8px;
+            height: 76px;
+            width: 1px;
+            background-color: rgba(0, 0, 0, 0.08);
+        }
+
+        ._trao_security_badge {
+            width: 96px;
+            height: 96px;
+            margin-bottom: 18px;
+
+            img,
+            svg {
+                display: block;
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.3;
+            margin: 0 0 8px;
+            color: clr.$primary_txt_clr;
+        }
+
+        p {
+            font-size: 12px;
+            line-height: 1.45;
+            margin: 0;
+            color: #444746;
+            max-width: 170px;
+        }
+    }
+
+    @media (max-width: 991px) {
+        padding: 24px 24px 64px;
+
+        ._trao_security_card {
+            padding: 52px 28px;
+            gap: 36px;
+        }
+
+        ._trao_security_header h2 {
+            font-size: 28px;
+        }
+
+        ._trao_security_grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            row-gap: 32px;
+        }
+
+        ._trao_security_item::after {
+            display: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding: 20px 24px 56px;
+
+        ._trao_security_card {
+            padding: 44px 20px;
+            gap: 32px;
+        }
+
+        ._trao_security_header {
+            h2 {
+                font-size: 24px;
+                line-height: 1.3;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+
+        ._trao_security_grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px 16px;
+        }
+
+        ._trao_security_item {
+            padding: 0 4px;
+
+            ._trao_security_badge {
+                width: 84px;
+                height: 84px;
+                margin-bottom: 14px;
+            }
+
+            h3 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 11.5px;
+            }
+        }
+
+        ._trao_security_item_hipaa {
+            grid-column: 1 / -1;
+            max-width: 210px;
+            justify-self: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        padding: 16px 20px 48px;
+
+        ._trao_security_card {
+            padding: 36px 16px;
+        }
+
+        ._trao_security_header h2 {
+            font-size: 22px;
+        }
+    }
+}

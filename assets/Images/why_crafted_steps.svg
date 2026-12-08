@@ -1,0 +1,17 @@
+<svg viewBox="0 0 420 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="6" width="404" height="114" rx="10" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.35"/>
+    <rect x="24" y="20" width="136" height="84" rx="8" fill="#FFFFFF" fill-opacity="0.24"/>
+    <rect x="172" y="20" width="32" height="24" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="172" y="50" width="32" height="24" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="172" y="80" width="32" height="24" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+    <circle cx="188" cy="32" r="5" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.2"/>
+    <circle cx="188" cy="62" r="5" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.2"/>
+    <circle cx="188" cy="92" r="5" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.2"/>
+    <path d="M232 104H266V90H300V76H334V62H368V48H396" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M248 104V86M248 86H262V95H248" fill="#FFFFFF" fill-opacity="0.7" stroke="#FFFFFF" stroke-width="1.2"/>
+    <path d="M282 90V72M282 72H296V81H282" fill="#FFFFFF" fill-opacity="0.7" stroke="#FFFFFF" stroke-width="1.2"/>
+    <path d="M316 76V58M316 58H330V67H316" fill="#FFFFFF" fill-opacity="0.7" stroke="#FFFFFF" stroke-width="1.2"/>
+    <path d="M350 62V44M350 44H364V53H350" fill="#FFFFFF" fill-opacity="0.7" stroke="#FFFFFF" stroke-width="1.2"/>
+    <path d="M382 48V30M382 30H396V39H382" fill="#FFFFFF" fill-opacity="0.85" stroke="#FFFFFF" stroke-width="1.2"/>
+</svg>
+
