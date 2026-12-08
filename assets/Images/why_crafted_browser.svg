@@ -1,0 +1,13 @@
+<svg viewBox="0 0 420 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="4" width="404" height="124" rx="10" fill="#FFFFFF" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.4"/>
+    <rect x="242" y="16" width="44" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.55"/>
+    <text x="264" y="27" text-anchor="middle" fill="#4B7B6B" font-family="system-ui, sans-serif" font-size="8" font-weight="600">Work</text>
+    <rect x="292" y="16" width="44" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.55"/>
+    <text x="314" y="27" text-anchor="middle" fill="#4B7B6B" font-family="system-ui, sans-serif" font-size="8" font-weight="600">About</text>
+    <rect x="342" y="16" width="52" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.55"/>
+    <text x="368" y="27" text-anchor="middle" fill="#4B7B6B" font-family="system-ui, sans-serif" font-size="8" font-weight="600">Contact</text>
+    <rect x="26" y="48" width="96" height="80" rx="8" fill="#FFFFFF" fill-opacity="0.22"/>
+    <rect x="134" y="48" width="150" height="80" rx="8" fill="#FFFFFF" fill-opacity="0.35"/>
+    <rect x="296" y="48" width="98" height="80" rx="8" fill="#FFFFFF" fill-opacity="0.22"/>
+</svg>
+
