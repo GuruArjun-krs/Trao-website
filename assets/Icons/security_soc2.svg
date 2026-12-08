@@ -1,0 +1,7 @@
+<svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="48" cy="48" r="41" fill="#F2F1EE" stroke="#9ACBC0" stroke-width="5"/>
+    <circle cx="48" cy="48" r="35" stroke="#B7DDD3" stroke-width="1.5"/>
+    <text x="48" y="45" text-anchor="middle" fill="#2A3431" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.4">AICPA</text>
+    <text x="48" y="59" text-anchor="middle" fill="#4E5B57" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600">SOC 2</text>
+</svg>
+
