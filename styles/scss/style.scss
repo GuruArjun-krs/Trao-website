@@ -301,15 +301,378 @@ main {
         }
     }
 
-    @media (max-width: 991px) {
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: auto;
-    }
+    // @media (max-width: 991px) {
+    //     grid-template-columns: repeat(2, 1fr);
+    //     grid-template-rows: auto;
+    // }
 
     @media (max-width: 768px) {
         grid-template-columns: 1fr;
         grid-template-rows: auto;
         padding: 0 24px;
         gap: 20px;
+    }
+}
+
+._trao_client_wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    h5 {
+        font-size: 20px;
+        color: clr.$primary_clr_500;
+        margin: 0;
+    }
+
+    ._trao_client_carousel {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+        mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+
+        &.is-marquee-ready {
+            ._trao_client {
+                animation: traoClientMarquee var(--trao-marquee-duration, 22s) linear infinite;
+            }
+
+            &:hover ._trao_client,
+            &:focus-within ._trao_client {
+                animation-play-state: paused;
+            }
+        }
+    }
+
+    ._trao_client {
+        display: flex;
+        align-items: center;
+        width: max-content;
+        will-change: transform;
+    }
+
+    ._trao_client_group {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        gap: 16px;
+        padding-right: 16px;
+
+        img {
+            width: 220px;
+            height: 74px;
+            flex: 0 0 auto;
+            display: block;
+            object-fit: contain;
+            padding: 20px 50px;
+            user-select: none;
+            -webkit-user-drag: none;
+        }
+    }
+
+    @media (max-width: 991px) {
+        ._trao_client_group {
+            gap: 12px;
+            padding-right: 12px;
+
+            img {
+                width: 176px;
+                height: 64px;
+                padding: 16px 34px;
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        gap: 18px;
+
+        h5 {
+            font-size: 16px;
+        }
+
+        ._trao_client_carousel {
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0%, #000 6%, #000 94%, transparent 100%);
+        }
+
+        ._trao_client_group {
+            gap: 12px;
+            padding-right: 12px;
+
+            img {
+                width: 140px;
+                height: 54px;
+                padding: 12px 24px;
+            }
+        }
+    }
+
+    @media (max-width: 480px) {
+        ._trao_client_group {
+            gap: 8px;
+            padding-right: 8px;
+
+            img {
+                width: 124px;
+                height: 48px;
+                padding: 10px 18px;
+            }
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        ._trao_client_carousel {
+            -webkit-mask-image: none;
+            mask-image: none;
+
+            &.is-marquee-ready ._trao_client {
+                animation: none;
+            }
+        }
+
+        ._trao_client {
+            width: 100%;
+            justify-content: center;
+        }
+
+        ._trao_client_group {
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-right: 0;
+
+            &[aria-hidden="true"] {
+                display: none;
+            }
+        }
+    }
+}
+
+@keyframes traoClientMarquee {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(var(--trao-marquee-shift, -50%), 0, 0);
+    }
+}
+
+._trao_problem_wrapper {
+    @include m.trao_wrapper;
+
+    ._trao_problem_child {
+        @include m.trao_wrapper_child;
+    }
+
+    @media (max-width: 991px) {
+        min-height: 320px;
+        padding: 56px 24px;
+
+        ._trao_problem_child {
+            h2 {
+                font-size: 28px;
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        min-height: auto;
+        padding: 48px 24px;
+
+        ._trao_problem_child {
+            gap: 14px;
+
+            h2 {
+                font-size: 24px;
+                line-height: 1.35;
+            }
+
+            p {
+                font-size: 15px;
+                line-height: 1.55;
+                text-align: center;
+            }
+        }
+    }
+
+    @media (max-width: 480px) {
+        padding: 40px 20px;
+
+        ._trao_problem_child {
+            gap: 12px;
+
+            h2 {
+                font-size: 21px;
+            }
+        }
+    }
+}
+
+._trao_result_wrapper {
+    @include m.trao_wrapper;
+    flex-direction: column;
+    gap: 40px;
+    overflow: hidden;
+
+    ._result_section_pattern {
+        position: absolute;
+        bottom: -140px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        opacity: 0.4;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    ._trao_result_child,
+    ._trao_result_grid {
+        position: relative;
+        z-index: 1;
+    }
+
+    ._trao_result_child {
+        @include m.trao_wrapper_child;
+    }
+
+    ._trao_result_grid {
+        width: 100%;
+        max-width: 1140px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 1fr;
+
+        ._trao_result_item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap: 8px;
+            padding: 16px 24px;
+            position: relative;
+
+            &:not(:last-child)::after {
+                content: '';
+                position: absolute;
+                top: 15%;
+                right: 0;
+                height: 70%;
+                width: 1px;
+                background-color: rgba(255, 255, 255, 0.2);
+            }
+
+            h3 {
+                font-family: typo.$font_bold;
+                font-size: 48px;
+                line-height: 1.15;
+                margin: 0;
+                color: clr.$white_clr;
+            }
+
+            p {
+                font-size: 16px;
+                line-height: 1.4;
+                margin: 0;
+                color: clr.$primary_clr_50;
+            }
+        }
+    }
+
+    @media (max-width: 991px) {
+        min-height: 320px;
+        padding: 56px 24px;
+        gap: 32px;
+
+        ._trao_result_child h2 {
+            font-size: 28px;
+        }
+
+        ._trao_result_grid {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+
+            ._trao_result_item {
+                padding: 24px 16px;
+
+                &::after {
+                    display: none;
+                }
+
+                &:nth-child(odd) {
+                    border-right: 1px solid rgba(255, 255, 255, 0.2);
+                }
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        min-height: auto;
+        padding: 48px 24px;
+        gap: 28px;
+
+        ._trao_result_child {
+            gap: 14px;
+
+            h2 {
+                font-size: 24px;
+                line-height: 1.35;
+            }
+
+            p {
+                font-size: 15px;
+                line-height: 1.55;
+            }
+        }
+
+        ._trao_result_grid {
+            ._trao_result_item {
+                padding: 20px 14px;
+
+                h3 {
+                    font-size: 34px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        ._result_section_pattern {
+            height: 180px;
+            object-fit: cover;
+            object-position: center bottom;
+        }
+    }
+
+    @media (max-width: 480px) {
+        padding: 40px 20px;
+        gap: 24px;
+
+        ._trao_result_child {
+            gap: 12px;
+
+            h2 {
+                font-size: 21px;
+            }
+        }
+
+        ._trao_result_grid {
+            ._trao_result_item {
+                padding: 16px 10px;
+                gap: 6px;
+
+                h3 {
+                    font-size: 28px;
+                }
+
+                p {
+                    font-size: 13px;
+                }
+            }
+        }
     }
 }
