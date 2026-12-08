@@ -54,7 +54,6 @@ function initClientCarousel() {
             return;
         }
 
-        // Keep enough trailing groups so the viewport stays filled across one full loop.
         const neededGroups = Math.max(2, Math.ceil(viewportWidth / groupWidth) + 1);
         const existingClones = track.querySelectorAll('._trao_client_group[data-clone="true"]');
         const neededClones = neededGroups - 1;
@@ -101,3 +100,87 @@ function initClientCarousel() {
 }
 
 initClientCarousel();
+
+function initWhatWeBuildTabs() {
+    const tabList = document.querySelector('._trao_wwb_tabs');
+    const panel = document.getElementById('traoWwbPanel');
+
+    if (!tabList || !panel) {
+        return;
+    }
+
+    const tabs = Array.from(tabList.querySelectorAll('._trao_wwb_tab'));
+    const titleEl = panel.querySelector('._trao_wwb_title');
+    const descEl = panel.querySelector('._trao_wwb_desc');
+    const imgEl = panel.querySelector('._trao_wwb_img');
+
+    const tabData = {
+        agents: {
+            title: 'Most AI responds. Ours executes.',
+            desc: 'We build multi-agent systems that reason across your data, access your tools, and run complex workflows end-to-end — delivering real business value.',
+            img: './assets/Images/wwb_ai_agents.svg',
+            alt: 'AI Agents multi-agent workflow workspace preview'
+        },
+        gtm: {
+            title: 'Pipeline & operations on autopilot.',
+            desc: 'We connect your CRM, outreach, and internal operations into automated workflows that qualify leads, enrich accounts, and eliminate manual handoffs.',
+            img: './assets/Images/wwb_gtm_ops.svg',
+            alt: 'GTM and Ops Automation workflow pipeline preview'
+        },
+        intelligence: {
+            title: 'Turn scattered knowledge into instant answers.',
+            desc: 'We unify documents, warehouses, and internal tools behind secure retrieval and analytics interfaces so teams decide with full context.',
+            img: './assets/Images/wwb_enterprise_intelligence.svg',
+            alt: 'Enterprise Intelligence cited search and analytics preview'
+        },
+        products: {
+            title: 'From zero to production-grade AI software.',
+            desc: 'We design and engineer customer-facing AI applications built for reliability, low latency, guardrails, and measurable user adoption.',
+            img: './assets/Images/wwb_ai_native_products.svg',
+            alt: 'AI-Native Products workspace and architecture preview'
+        }
+    };
+
+    const activateTab = (tab) => {
+        const key = tab.dataset.wwbTab;
+        const data = tabData[key];
+        if (!data) {
+            return;
+        }
+
+        tabs.forEach((item) => {
+            const isSelected = item === tab;
+            item.classList.toggle('is-active', isSelected);
+            item.setAttribute('aria-selected', String(isSelected));
+        });
+
+        panel.setAttribute('aria-labelledby', tab.id);
+        if (titleEl) {
+            titleEl.textContent = data.title;
+        }
+        if (descEl) {
+            descEl.textContent = data.desc;
+        }
+        if (imgEl) {
+            imgEl.src = data.img;
+            imgEl.alt = data.alt;
+        }
+    };
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activateTab(tab));
+
+        tab.addEventListener('keydown', (event) => {
+            if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') {
+                return;
+            }
+            event.preventDefault();
+            const dir = event.key === 'ArrowRight' ? 1 : -1;
+            const nextTab = tabs[(index + dir + tabs.length) % tabs.length];
+            nextTab.focus();
+            activateTab(nextTab);
+        });
+    });
+}
+
+initWhatWeBuildTabs();
